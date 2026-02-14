@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AYAAN BADAN PHARMACY BULAY</title>
+<style>
+/* --- ANIMATIONS --- */
+@keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+
+/* General */
+body { margin: 0; font-family: 'Segoe UI', Arial, sans-serif; background: #f4f7f6; color: #222; scroll-behavior: smooth; }
+header { background: #009688; color: white; text-align: center; padding: 50px 20px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+.logo { width: 100px; height: 100px; background: white; border-radius: 50%; padding: 5px; margin-bottom: 10px; border: 3px solid #ffd700; object-fit: contain; }
+
+/* Navigation */
+nav { background: #00796b; text-align: center; padding: 15px; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+nav a { color: white; margin: 0 20px; font-weight: bold; text-decoration: none; font-size: 16px; transition: 0.3s; }
+nav a:hover { color: #ffd700; }
+
+/* Section Title */
+.section-title { text-align: center; padding-top: 60px; color: #00796b; font-size: 32px; font-weight: bold; }
+
+/* --- ALAABTA OO LA GAABIYAY (COMPACT PRODUCTS) --- */
+.products { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+    gap: 15px; 
+    padding: 20px 10%; 
+}
+.card { 
+    background: white; 
+    padding: 12px; 
+    border-radius: 12px; 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05); 
+    text-align: center; 
+    transition: 0.4s; 
+    animation: fadeInUp 0.8s ease-out; 
+    border-bottom: 3px solid #009688; 
+}
+.card:hover { transform: translateY(-5px); }
+
+.card img { 
+    width: 100%; 
+    height: 120px; 
+    object-fit: cover; 
+    border-radius: 8px; 
+    margin-bottom: 10px; 
+}
+
+.card h3 { margin: 5px 0; font-size: 17px; color: #333; }
+.card p { font-size: 12px; color: #666; margin-bottom: 10px; height: 35px; overflow: hidden; }
+
+/* WhatsApp Button */
+.order-btn { 
+    display: inline-block; 
+    background: #25d366; 
+    color: white; 
+    padding: 8px 15px; 
+    border-radius: 50px; 
+    text-decoration: none; 
+    font-weight: bold; 
+    font-size: 12px; 
+    transition: 0.3s; 
+}
+.order-btn:hover { background: #128c7e; }
+
+/* Payment Section */
+.payment-section { background: #e0f2f1; padding: 60px 20px; text-align: center; }
+.payment-methods { display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-top: 30px; }
+.pay-card { background: white; padding: 25px; border-radius: 20px; width: 200px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); animation: bounce 3s infinite alternate; }
+.pay-card h4 { margin: 0 0 10px; color: #00796b; font-size: 22px; }
+.pay-card p { font-size: 18px; font-weight: bold; margin: 0; color: #444; }
+
+/* Contact Section */
+.contact-section { background: #004d40; color: white; padding: 80px 20px; text-align: center; }
+.main-contact-btn { display: inline-block; background: #ffd700; color: #004d40; padding: 18px 45px; border-radius: 50px; text-decoration: none; font-weight: bold; font-size: 20px; margin-top: 25px; transition: 0.3s; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
+.phone-link { color: #ffd700; font-size: 26px; display: block; margin-top: 20px; text-decoration: none; font-weight: bold; }
+
+footer { background: #00332c; color: #999; text-align: center; padding: 25px; font-size: 14px; }
+
+@media(max-width:768px){ .products { padding: 15px; } nav a { margin: 0 5px; font-size: 13px; } }
+</style>
+</head>
+<body id="home">
+
+<header>
+    <img src="Baixar uma minimalista logotipo Projeto para uma farmacia, exibindo uma símbolo este representa saúde e bem-estar, uma minimalista logotipo este captura a essência do comércio eletrônico gratuitamente.jpeg" alt="AYAAN BADAN PHARMACY Logo" class="logo">
+    <h1>AYAAN BADAN PHARMACY BULAY</h1>
+    <p>Adeeg Hufan, Daawo Tayo Leh & Qiimo Macquul Ah</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#products">products</a>
+    <a href="#payment">payment</a>
+    <a href="#contact">contact</a>
+</nav>
+
+<section id="products">
+    <h2 class="section-title">Daawooyinka aan Heyno</h2>
+    <div class="products">
+        <div class="card"> 
+            <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400" alt="Painkillers"> 
+            <h3>Painkillers</h3> 
+            <p>Panadol iyo Aspirin.</p> 
+            <a href="https://wa.me/252612225754?text=Asc, waxaan rabaa: Painkillers" class="order-btn">Dalbo WhatsApp</a>
+        </div>
+        <div class="card"> 
+            <img src="https://images.unsplash.com/photo-1512069772995-ec65ed45afd6?w=400" alt="Antibiotics"> 
+            <h3>Antibiotics</h3> 
+            <p>Daawooyinka infekshinka.</p> 
+            <a href="https://wa.me/252612225754?text=Asc, waxaan rabaa: Antibiotics" class="order-btn">Dalbo WhatsApp</a>
+        </div>
+        <div class="card"> 
+            <img src="Vitamin C Ascorbinsäure 500mg_ Lebensmittelqualität _ Buxtrade.jpeg"> 
+            <h3>Vitamin C</h3> 
+            <p>Xoojinta difaaca jirka.</p> 
+            <a href="https://wa.me/252612225754?text=Asc, waxaan rabaa: Vitamin C" class="order-btn">Dalbo WhatsApp</a>
+        </div>
+        <div class="card"> 
+            <img src="10 Best Herbal Cough Syrups Available in India - 2024 Update.jpeg"> 
+            <h3>Cough Syrup</h3> 
+            <p>Dajiye loogu talagalay qufaca.</p> 
+            <a href="https://wa.me/252612225754?text=Asc, waxaan rabaa: Cough Syrup" class="order-btn">Dalbo WhatsApp</a>
+        </div>
+        <div class="card"> 
+            <img src="download (11).jpeg"> 
+            <h3>Omega 3</h3> 
+            <p>Caafimaadka wadnaha.</p> 
+            <a href="https://wa.me/252612225754?text=Asc, waxaan rabaa: Omega 3" class="order-btn">Dalbo WhatsApp</a>
+        </div>
+        <div class="card"> 
+            <img src="https://images.unsplash.com/photo-1585435557343-3b092031a831?w=400" alt="Paracetamol"> 
+            <h3>Paracetamol</h3> 
+            <p>Xanuunada guud ee jirka.</p> 
+            <a href="https://wa.me/252612225754?text=Asc, waxaan rabaa: Paracetamol" class="order-btn">Dalbo WhatsApp</a>
+        </div>
+        <div class="card"> 
+            <img src="https://images.unsplash.com/photo-1628771065518-0d82f1938462?w=400" alt="Eye Drops"> 
+            <h3>Eye Drops</h3> 
+            <p>Daryeelka iyo nadaafada indhaha.</p> 
+            <a href="https://wa.me/252612225754?text=Asc, waxaan rabaa: Eye Drops" class="order-btn">Dalbo WhatsApp</a>
+        </div>
+        <div class="card"> 
+            <img src="download (11).jpeg"> 
+            <h3> Metformin 850 mg</h3> 
+            <p>xakameynta sokorta.</p> 
+            <a href="https://wa.me/252612225754?text=Asc, waxaan rabaa: Baby Milk" class="order-btn">Dalbo WhatsApp</a>
+        </div>
+        <div class="card"> 
+            <img src="https://images.unsplash.com/photo-1603398938378-e54eab446dde?w=400" alt="First Aid Kit"> 
+            <h3>First Aid Kit</h3> 
+            <p>Agabka dhaawacyada fudud.</p> 
+            <a href="https://wa.me/252612225754?text=Asc, waxaan rabaa: First Aid Kit" class="order-btn">Dalbo WhatsApp</a>
+        </div>
+        <div class="card"> 
+            <img src="download (11).jpeg"> 
+            <h3>Inhaler</h3> 
+            <p>Neefta iyo dhibka asmo-da.</p> 
+            <a href="https://wa.me/252612225754?text=Asc, waxaan rabaa: Inhaler" class="order-btn">Dalbo WhatsApp</a>
+        </div>
+        <div class="card"> 
+            <img src="Home Oberarm-Blutdruckmessgerät, USB, digitales Blutdruckmessgerät, automatisches BP-Messgerät,.jpeg"> 
+            <h3>Blood Pressure</h3> 
+            <p>Daawooyinka xakamaynta dhiig-karka.</p> 
+            <a href="https://wa.me/252612225754?text=Asc, waxaan rabaa: Blood Pressure medicine" class="order-btn">Dalbo WhatsApp</a>
+        </div>
+        <div class="card"> 
+            <img src="Alucid Antacid & Anti Flatulence Peppermint Flavour ( 100ml ).jpeg"> 
+            <h3>Antacid</h3> 
+            <p>Dajiye loogu talagalay laab-jeexa.</p> 
+            <a href="https://wa.me/252612225754?text=Asc, waxaan rabaa: Antacid" class="order-btn">Dalbo WhatsApp</a>
+        </div>
+    </div>
+</section>
+
+<section class="payment-section" id="payment">
+    <h2>Habka Lacag Bixinta</h2>
+    <div class="payment-methods">
+        <div class="pay-card">
+            <h4>EVC Plus</h4>
+            <p>612225754</p>
+        </div>
+        <div class="pay-card" style="animation-delay: 0.5s;">
+            <h4>edahab</h4>
+            <p>682225754</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact-section" id="contact">
+    <h2>Nala Soo Xiriir Hadda</h2>
+    <a href="https://wa.me/252612225754" class="main-contact-btn">Nagala hadal WhatsApp</a>
+    <a href="tel:612225754" class="phone-link">📞 612225754</a>
+</section>
+
+<footer>
+    <p>© 2026 AYAAN BADAN PHARMACY BULAY - Dhamaan xuquuqda way dhowrsan tahay</p>
+</footer>
+
+</body>
+</html>
